@@ -13,6 +13,10 @@ Shrestha R., Karunadasa S., Grismer T. S., Reyes A. V., Xu S.-L. "SECRET AGENT O
 [doi:10.1016/j.mcpro.2024.100732](https://doi.org/10.1016/j.mcpro.2024.100732) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC10979276).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 Supplementary Data 1 (`mmc1.csv`, open access, copied here as `supplementary_data_1.csv`) has 87 rows and the columns `Acc..`, `DB.Peptide sequence`, `Median.L.H.Int.F1`, `Median.L.H.Int.F2` and `Linkage`. Rows 2-73 are the 72 O-GlcNAc peptides, rows 74-88 are 15 control peptides. F1 and F2 are the two biological replicates of the 14N/15N SILIA experiment; L/H is the light-to-heavy ratio, WT over *sec-5*.
@@ -170,7 +174,3 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Funding and additional information). "This work was funded by the National Institutes of Health grants R01GM135706 and S10OD030441 to S.-L. X. and by the Carnegie Endowment Fund to the Carnegie Mass Spectrometry Facility. The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
