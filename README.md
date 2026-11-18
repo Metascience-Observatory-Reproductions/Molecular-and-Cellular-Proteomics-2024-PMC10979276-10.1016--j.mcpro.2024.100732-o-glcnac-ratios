@@ -170,3 +170,7 @@ cd rngdetect_replay_kit && python replay.py && Rscript replay.R
 ```
 
 **Funding stated** (Funding and additional information). "This work was funded by the National Institutes of Health grants R01GM135706 and S10OD030441 to S.-L. X. and by the Carnegie Endowment Fund to the Carnegie Mass Spectrometry Facility. The content is solely the responsibility of the authors and does not necessarily represent the official views of the National Institutes of Health."
+
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
